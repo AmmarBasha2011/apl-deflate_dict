@@ -1,0 +1,20 @@
+{
+  "name": "deflate_dict",
+  "package": "deflate_dict",
+  "version": "1.0.0",
+  "title": "مكتبة deflate_dict — مكتبة deflate_dict للغة APL للغة APL",
+  "description": "مكتبة deflate_dict للغة APL. كلمات عربية للغة APL تلف حزمة deflate_dict.",
+  "entry": "deflate_dict_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deflate_dict"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deflate_dict"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deflate_dict"
+}
