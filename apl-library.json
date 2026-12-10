@@ -3,7 +3,7 @@
  "package": "deflate_dict",
  "version": "1.0.0",
  "title": "مكتبة deflate_dict للغة APL",
- "description": "مكتبة deflate_dict للغة APL. كلمات عربية للغة APL تلف حزمة deflate_dict.",
+ "description": "تسطيح القواميس وإعادة بنائها بأسماء عربية: كشف الأوراق وترميز القوائم.",
  "entry": "deflate_dict_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
